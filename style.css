@@ -63,20 +63,42 @@ html {
     font-size: 22.5px;
     line-height: 2;
 }
+/* Tech Stack*/
 .tech-stack {
     margin-top: 150px;
+    overflow: hidden;
 }
 .tech-icons {
-    display: flex;
+    display: flex;/* 由左往右 */
     overflow-x: scroll; /* 放不下的圖片往右放 */
     scrollbar-width: none; /* 隱藏 scrollbar */
     gap: 12.5px;
+}
+.tech-icons-wrapper {
+    display: flex;
+    width: fit-content;
+    animation: scroll 25s linear infinite;
+}
+.tech-icons-wrapper:hover {
+    animation-play-state: paused;
 }
 .tech-icon {
     width: 100px;
     height: 100px;
     object-fit: contain; /* 維持圖片比例 */
     margin: 12.5px;
+    transition: transform 0.3s ease; /*add this line*/
+}
+.tech-icon:hover{
+    transform: scale(1.1);
+}
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
 }
 /* Timeline */
 .timeline {
@@ -218,4 +240,17 @@ html {
 .social-icon svg {
     width: 24px;
     height: 24px;
+}
+/*typewriter*/
+.typewriter-container {
+    display: flex;
+    justify-content: center;
+}
+.typewriter {
+    border-right: 2px solid black; /* cursor */
+    width: fit-content;
+    animation: blink 0.75s step-end infinite;
+}
+ @keyframes blink {
+    50% { border-color: transparent; }
 }
