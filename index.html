@@ -15,6 +15,7 @@
                 <li class="nav-item"><a href="#about">About</a></li>
                 <li class="nav-item"><a href="#projects">Projects</a></li>
                 <li class="nav-item"><a href="#contact">Get in Touch</a></li>
+                <li class="nav-item"><a href="#review">Review</a></li>
                 <!-- 其他自己想加的區塊 -->
             </ul>
         </div>
@@ -27,15 +28,16 @@
         <!--Freshman. Institute of Communication. Full stack developer...-->
     </section>
     <section id="about">
-        <div class="about-me">
-            <img src="profile.png" alt="Profile Picture" class="profile-pic">
+        <div class="about-me fade-in-section">
+            <img src="profile.jpg" alt="Profile Picture" class="profile-pic">
             <div>
                 <h2>About Me</h2>
-                <p>我們是陽明交大軟體開發社（NYCU SDC），旨在聚集交清人才，<br>
-                    加速推動兩校在資訊領域的發展，同時引領更多的新人成為人才，♾️ 循環。</p>
+                <p>我是顏偉丞，2002年生，台中人。喜愛音樂、展覽、旅遊、上山下海...<br>
+                    大學生有時間，沒錢可花；社會人沒時間，有錢沒地方花；<br>
+                    研究生則是沒時間也沒錢。
             </div>
         </div>
-        <div class="tech-stack">
+        <div class="tech-stack fade-in-section">
             <h2>Tech Stack</h2>
             <div class="tech-icons-wrapper">
                 <div class="tech-icons">
@@ -66,43 +68,25 @@
                 </div>
             </div>
         </div>
-        <div class="timeline">
+        <div class="timeline fade-in-section">
             <h2>Timeline</h2>
             <ul>
-                <li><strong>1992：</strong>交大校園網路策進會 CCCA（SDC 前身）成立</li>
-                <li><strong>2009：</strong>因資訊技術普及校計中設備完善，CCCA 功成身退並宣布結束社團</li>
-                <li><strong>2010：</strong>NBA（NCTU 網路福利社）正式成立，主打技術交流、開源、創新精神</li>
-                <li><strong>2022：</strong>社團更名為「SDC 軟體開發社」，並繼承 CCCA/NBA 歷史與文件</li>
-                <li><strong>2024：</strong>SDC 正式成立</li>
+                <li><strong>2002：</strong>出生</li>
+                <li><strong>2020：</strong>進入大學，看別人好捲</li>
+                <li><strong>2024：</strong>進入研究所</li>
+                <li><strong>2026：</strong>好想畢業...</li>
                 <!-- 自己的經歷 -->
             </ul>
         </div>
     </section>
     <section id="projects">
         <h2>Projects</h2>
+        <div class="project-search">
+        <input type="text" id="project-search-input" placeholder="Search projects...">
+        <button id="project-search-btn">🔎</button>
+        </div> 
         <div class="project-list">
-            <div class="project-item" data-url="https://github.com/NYCU-SDC/full-stack-intro-frontend">
-                <h3>Full Stack Intro.</h3>
-                <p>從零開始認識前後端開發！從環境設定、HTML、CSS、JavaScript 等基礎打好地基，並逐步學習版面切版、網頁動態效果實作，讓大家都能獨立完成屬於自己、能「動起來」的互動式履歷網站。</p>
-                <p>Created on 2025/09/22</p>
-            </div>
-            <div class="project-item" data-url="https://github.com/NYCU-SDC/full-stack-advanced-frontend">
-                <h3>Full Stack Advanced</h3>
-                <p>這門課會透過實作任務管理工具，熟悉 React 的開發生態系，了解前端的實作細節。下學期則會延續專案，完成 Golang 後端，學習完整的前後端開發。</p>
-                <p>Created on 2025/08/29</p>
-            </div>
-            <div class="project-item" data-url="https://github.com/NYCU-SDC/core-system-frontend">
-                <h3>Core System</h3>
-                <p>一站式完成大部分行政操作，不必在表單、試算表和群組訊息間來回切換。<br>
-                    從真實需求出發，逐步迭代。<br>
-                    讓行政變簡單，把時間留給更有價值的活動與交流。</p>
-                <p>Created on 2025/05/29</p>
-            </div>
-            <div class="project-item" data-url="https://github.com/NYCU-SDC/clustron-frontend">
-                <h3>Clustron</h3>
-                <p>Clustron 是一個計算機叢集與異質計算管理的可視化解決方案，結合實驗室與課程的實務需求，提供一個可實際運作的解決方案。</p>
-                <p>Created on 2025/04/16</p>
-            </div>
+            
         </div>
     </section>
     <section id="contact">
@@ -136,6 +120,29 @@
             <button type="submit">Send Message</button>
         </div>
     </section>
+    <section id="review">
+    <h2>Review</h2>
+    <div class="review-container fade-in-section">
+        <p>
+            這裡是我學習程式、參與社團與完成專案時的心得紀錄。
+        </p>
+
+        <div class="review-item">
+            <h3>修課心得：Web Programming</h3>
+            <p>讓我學習如何寫網頁，我覺得網頁最有趣的部份是更改程式後就可以馬上看到結果，不像C和python得靠很多其他方式去debug。
+            </p>
+        </div>
+
+        <div class="review-item">
+            <h3>社團心得：SDC 軟體開發社</h3>
+            <p>謝謝社長、Nikka、Ethel、Rae及社員們帶我們入門程式<br>
+                我覺得你們溫柔又有耐心<br>
+                如果時間上允許的話，下學期還想繼續參加。
+            </p>
+        </div>
+    </div>
+    </section>
+
 
     <script src="script.js"></script>
 </body>
